@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Code Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">🛡️ SecureScan</div>
+        <nav>
+            <a href="#scanner">Scanner</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span class="tag">CYBER SECURITY TOOL</span>
+        <h1>Secure Code Assessment</h1>
+        <p>Analyze your source code and identify common security weaknesses.</p>
+        <a href="#scanner" class="hero-btn">Start Scanning</a>
+    </section>
+
+    <main class="container" id="scanner">
+
+        <section class="scanner-card">
+            <div class="section-heading">
+                <div>
+                    <h2>Source Code Scanner</h2>
+                    <p>Paste your source code below to check for common vulnerabilities.</p>
+                </div>
+                <span class="status">● Scanner Ready</span>
+            </div>
+
+            <label for="language">Select Language</label>
+            <select id="language">
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="php">PHP</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="codeInput">Source Code</label>
+            <textarea id="codeInput" placeholder="// Paste your source code here..."></textarea>
+
+            <div class="actions">
+                <button id="scanBtn">🔍 Scan Code</button>
+                <button id="sampleBtn" class="secondary">Load Sample</button>
+                <button id="clearBtn" class="secondary">Clear</button>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <section id="results" class="results hidden">
+            <h2>Security Assessment Report</h2>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3 id="totalCount">0</h3>
+                    <p>Total Issues</p>
+                </div>
+                <div class="stat high">
+                    <h3 id="highCount">0</h3>
+                    <p>High Risk</p>
+                </div>
+                <div class="stat medium">
+                    <h3 id="mediumCount">0</h3>
+                    <p>Medium Risk</p>
+                </div>
+                <div class="stat low">
+                    <h3 id="lowCount">0</h3>
+                    <p>Low Risk</p>
+                </div>
+            </div>
+
+            <div class="filter">
+                <label for="severityFilter">Filter by severity:</label>
+                <select id="severityFilter">
+                    <option value="all">All Issues</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div>
+
+            <div id="findings"></div>
+
+            <button id="downloadBtn" class="download-btn">Download Security Report</button>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About SecureScan</h2>
+            <p>
+                SecureScan is a basic educational source code assessment tool.
+                It checks for common risky coding patterns such as possible SQL
+                injection, hardcoded passwords, unsafe HTML assignment and eval().
+            </p>
+            <p><strong>Note:</strong> This tool is not a replacement for a professional security audit.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SecureScan | Cyber Security Internship Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

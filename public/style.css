@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #172033;
+    line-height: 1.6;
+}
+
+.header {
+    background: #101c35;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #55d6be;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101c35, #174b72);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.tag {
+    color: #55d6be;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #d5e1ef;
+    margin-bottom: 28px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #55d6be;
+    color: #10243b;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.scanner-card,
+.results,
+.about {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 5px 20px rgba(20, 40, 70, 0.07);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-heading p,
+.about p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.status {
+    color: #14805e;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4dce8;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+select:focus,
+textarea:focus {
+    border-color: #2877ad;
+}
+
+textarea {
+    min-height: 240px;
+    resize: vertical;
+    background: #101c35;
+    color: #d8f1e9;
+    font-family: Consolas, monospace;
+    line-height: 1.6;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    background: #176b91;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.88;
+}
+
+.secondary {
+    background: #e7edf5;
+    color: #26364d;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.results h2,
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat {
+    background: #eef3fa;
+    padding: 20px;
+    text-align: center;
+    border-radius: 9px;
+}
+
+.stat h3 {
+    font-size: 28px;
+}
+
+.high h3 {
+    color: #dc3545;
+}
+
+.medium h3 {
+    color: #d48a00;
+}
+
+.low h3 {
+    color: #14805e;
+}
+
+.filter {
+    max-width: 300px;
+    margin: 20px 0;
+}
+
+.finding {
+    border: 1px solid #e0e6ee;
+    border-left: 5px solid #d48a00;
+    padding: 17px;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+
+.finding.High {
+    border-left-color: #dc3545;
+}
+
+.finding.Medium {
+    border-left-color: #d48a00;
+}
+
+.finding.Low {
+    border-left-color: #14805e;
+}
+
+.finding p {
+    color: #64748b;
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.severity {
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.download-btn {
+    background: #14805e;
+    margin-top: 15px;
+}
+
+.about p {
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    background: #101c35;
+    color: #d5e1ef;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    .header {
+        padding: 16px 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .scanner-card,
+    .results,
+    .about {
+        padding: 18px;
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "secure-code-assessment",
+    "version": "1.0.0",
+    "description": "A web-based source code security assessment tool",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^5.1.0"
+    }
+}
